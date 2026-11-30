@@ -7,7 +7,7 @@ public class CargoBay
 
     public bool TryAdd(string name)
     {
-        if (_items.Count >= 2)//lett endre max 2 >
+        if (_items.Count >= 2)     //lett endre max 2 > kan add max to. med enhhet >= 2 kan ikke add enn 1 
         {
             return false;
         }

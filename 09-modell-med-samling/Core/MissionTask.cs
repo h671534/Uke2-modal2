@@ -12,7 +12,7 @@ public class MissionTask
         Title = title;
     }
 
-    public void Complete()
+    public void Complete()     //MissionTask.Complete() gir IsCompleted
     {
         IsCompleted = true;
     }

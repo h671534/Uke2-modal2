@@ -1,6 +1,6 @@
 namespace SpaceAcademy;
 
-public class MissionTask
+public class MissionTask      //har egenskaper med id og title med metode som sier at den complet eller ikke(T or F)
 {
     public int Id { get; }
     public string Title { get; }
@@ -14,6 +14,11 @@ public class MissionTask
 
     public void Complete()
     {
+        if (Id != 0 && Title != null)
+        {
+            IsCompleted = true;
+        }
+
         // TODO: Implementer først etter en rød test.
     }
 }

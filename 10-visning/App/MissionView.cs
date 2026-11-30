@@ -21,8 +21,26 @@ public class MissionView
         Console.WriteLine(message);
     }
 
-    public void ShowTasks(List<MissionTask> tasks)
+    public void ShowTasks(List<MissionTask> tasks)   //får en liste med oppdrager som argument,trenger derfor ikke opprette sin egen MissionBoard eller hente oppdragene selv,som i sista oppgave 09
     {
+
+        if (tasks.Count == 0)
+        {
+            Console.WriteLine("Ingen oppdrag");
+            return;
+        }
+
+        foreach (var task in tasks)
+        {
+            string status = task.IsCompleted ? "Fullført" : "Venter";  //valgte mellom Venter og Fullført.de som har id 1 full,2 venter
+
+            Console.WriteLine($"ID: {task.Id}, Tittel: {task.Title}, Status: {status}");
+        }
+
+
+
+
+
         // TODO: Vis tommelding eller alle oppdrag. Ikke endre tasks.
     }
 }

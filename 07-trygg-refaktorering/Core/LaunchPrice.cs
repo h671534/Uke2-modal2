@@ -1,19 +1,57 @@
+using System.Reflection.Metadata;
+
 namespace SpaceAcademy;
 
 public static class LaunchPrice
 {
-    public static int Calculate(int n, bool p)
+
+    public static int Calculate(int count, bool priority)
     {
-        int x = 0;
-        if (p)
+
+        int pris = 0;                 //(count: 1, priority: True, expected: 120) 
+        if (priority)
         {
-            x = n * 100;
-            x = x + n * 20;
+            pris = (count * 100) + (count * 20);  // oppdager feil ved endre 20 
+
+
         }
         else
         {
-            x = n * 100;
+
+            pris = count * 100;
+
         }
-        return x;
+        return pris;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        // int pris = 0;
+        // if (priority)
+        // {
+
+        //     if(count >= 0 && count <= 20)
+        //     {
+        //         pris = count * 100; 
+
+        //     }
+
+        //     x = x + count * 20;
+        // }
+        // else
+        // {
+        //     x = count * 100;
+        // }
+        // return x;
     }
 }

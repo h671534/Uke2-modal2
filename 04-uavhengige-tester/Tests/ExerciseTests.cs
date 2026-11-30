@@ -73,7 +73,7 @@ public class ExerciseTests
         bay.TryAdd(m1);
         bay.TryAdd(m2);
 
-        bool actal3 = bay.TryAdd(m3);
+        bool actal3 = bay.TryAdd(m3); // gir false fordi   if (_items.Count >= 2)  false,derfor fortsatt count 2
 
 
         // Then
@@ -91,15 +91,16 @@ public class ExerciseTests
         // When
         var object1 = new CargoBay();
         var object2 = new CargoBay();  //den tom fordi Kontrollere at det andre fortsatt har Count == 0.
+
         object1.TryAdd(v);
         // object2.TryAdd(v2);
 
         // Then
         Assert.Equal(1, object1.Count);
-        Assert.Equal(0, object2.Count);
+        Assert.Equal(0, object2.Count); //vi legger ikke inne 
 
     }//resultat test est summary: total: 5; failed: 0; succeeded: 5; skipped: 0; duration: 2,6s
      // resultat av kjøre siste metode alene__ Test summary: total: 1; failed: 0; succeeded: 1; skipped: 0; duration: 2,4s
      // etter set alle sammen__Test summary: total: 5; failed: 0; succeeded: 5; skipped: 0; duration: 2,7s
-
+     //når kjørte en test alene ,tester bare den i resultat,og er bestå.
 }
