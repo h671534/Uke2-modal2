@@ -48,8 +48,10 @@ public class ExerciseTests
     {
         var board = new MissionBoard();
         board.Add("Lad rover");
-        var copy = board.GetAll();
-        copy.Clear();
+
+        var copy = board.GetAll();// kopien skal ha samme innhold som tavlen
+
+        copy.Clear(); // endrer kopien, men ikke tavlen
         Assert.Equal(1, board.Count);
     }
 }

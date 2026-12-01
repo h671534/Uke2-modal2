@@ -14,12 +14,12 @@ public class MissionBoard
         return task;
     }
 
-    public List<MissionTask> GetAll()
+    public List<MissionTask> GetAll() // returnerer en kopi av listen, slik at den som kaller ikke kan endre den interne listen
     {
         return new List<MissionTask>(_tasks);
     }
 
-    public bool Complete(int id)
+    public bool Complete(int id)// fullfører oppdraget med gitt id, returnerer true hvis det ble fullført, false hvis id ikke finnes
     {
         foreach (var task in _tasks)
         {

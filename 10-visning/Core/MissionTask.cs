@@ -12,7 +12,7 @@ public class MissionTask     //fyle tavle(bord) fra missionBord med den oppdrag 
         Title = title;
     }
 
-    public void Complete()
+    public void Complete() // fullfører oppdraget, setter IsCompleted til true
     {
         IsCompleted = true;
     }

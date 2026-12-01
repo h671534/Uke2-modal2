@@ -12,7 +12,7 @@ public class MissionTask
         Title = title;
     }
 
-    public void Complete()
+    public void Complete()// fullfører oppdraget, setter IsCompleted til true
     {
         IsCompleted = true;
     }

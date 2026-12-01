@@ -6,7 +6,7 @@ namespace SpaceAcademy.Tests;
 public class ExerciseTests
 {
     [Fact]
-    public void Calculate_ThreeCrewForFourDays_Returns24()
+    public void Calculate_ThreeCrewForFourDays_Returns24()//Calculate(3, 4)
     {
         // Arrange
         int crewCount = 3;
@@ -24,7 +24,7 @@ public class ExerciseTests
 
     // Calculate(0, 4)
     [Fact]
-    public void Test_ingenpersonerForfourDays_return0()
+    public void Test_ingenpersonerForfourDays_return0()//Calculate(0, 4)
     {
         // Given
         int crewCount2 = 0;

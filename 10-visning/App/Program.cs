@@ -3,7 +3,7 @@ using SpaceAcademy.ConsoleApp;
 
 var board = new MissionBoard();  //  opprettes MissionBoard \tavle\
 
-var view = new MissionView();
+var view = new MissionView(); // opprettes MissionView \visning\
 
 Console.WriteLine("Demo 1: tom tavle");
 view.ShowTasks(board.GetAll());

@@ -31,6 +31,7 @@ public class MissionView
         foreach (var task in tasks)
         {
             string status = "Venter";
+
             if (task.IsCompleted)
             {
                 status = "Fullført";

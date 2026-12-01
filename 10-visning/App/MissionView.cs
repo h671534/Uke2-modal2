@@ -2,7 +2,7 @@ using SpaceAcademy;
 
 namespace SpaceAcademy.ConsoleApp;
 
-public class MissionView
+public class MissionView  // visning av oppdragene på tavlen, og leser input fra brukeren
 {
     public void ShowMenu()
     {
