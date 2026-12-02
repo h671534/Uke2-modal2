@@ -19,7 +19,7 @@ public class MissionBoard
         return new List<MissionTask>(_tasks);
     }
 
-    public bool Complete(int id)// fullfører oppdraget med gitt id, returnerer true hvis det ble fullført, false hvis id ikke finnes
+    public bool Complete(int id)// fullfører oppdraget med gitt id, returnerer true hvis det ble fullført, false hvis id ikke finnes(ikke fullført)
     {
         foreach (var task in _tasks)
         {
