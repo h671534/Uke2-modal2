@@ -16,6 +16,7 @@ Console.WriteLine($"Forventet: 2. Faktisk: {actual3}");
 int actual4 = FuelCalculator.Calculate(20, 30);
 Console.WriteLine($"Forventet: 1200. Faktisk: {actual4}");
 
+//vi kan legge til flere testeksempler her.
 
 
 

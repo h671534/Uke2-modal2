@@ -45,4 +45,8 @@ derfor det er viktig å sammenligne det faktiske resultatet med det forventede r
 
 ## 4. Endringer
 
-Hvilke filer endret du, og hvorfor?
+Forventet: 24. Faktisk: 24
+Forventet: 0. Faktisk: 0
+Forventet: 0. Faktisk: 0
+Forventet: 2. Faktisk: 2
+Forventet: 1200. Faktisk: 1200
